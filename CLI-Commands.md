@@ -15,5 +15,5 @@ Commands:
 
     vers        list all available versions of an environment configuration
     ver         show the details of an environment configuration version
-    addver      adds a new version of an environment
+    addver      adds a new version of an environment configuration
     rmver       remove a version of an environment configuration
