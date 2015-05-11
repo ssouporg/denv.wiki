@@ -11,7 +11,7 @@ Pull the image from the Docker Hub.
 Make sure you have a MongoDB database you can use. For example you can use one from Docker Hub:
 
     docker pull tutum/mongodb
-    docker run -d --restart=always --name denvd-db -p 27017:27017 -p 28017:28017 -e AUTH=no -v /home/synaptiq/data/mongodb:/data/db tutum/mongodb
+    docker run -d --restart=always --name denvd-db -p 27017:27017 -p 28017:28017 -e AUTH=no -v /home/user/data/mongodb:/data/db tutum/mongodb
 
 And run the server (replace the ip address with the one of your Docker and MongoDB host):
 
