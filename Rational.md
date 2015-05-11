@@ -2,5 +2,5 @@ Docker makes single container applications easily manageable: we can keep multip
 
 The same is not true for multicontainer applications:
 
-- [Fig/Docker Compose](https://docs.docker.com/compose/) offers a way to define the structure of a multicontainer application in a declarative way, and to manage it from the command line. This is very nice, but there is no way (yet) to manage the creation/monitoring of the application remotely via an API, and to have the configuration and runtime state somehow stored in the server.
+- [Fig/Docker Compose](https://docs.docker.com/compose/) offer a way to define the structure of a multicontainer application in a declarative way, and to manage it from the command line. This is very nice, but there is no way (yet) to manage the creation/monitoring of the application remotely via an API, and to have the configuration and runtime state somehow stored in the server.
 - [Kubernetes](http://kubernetes.io/)
