@@ -1,4 +1,4 @@
-Denv is a tool to build, deploy, launch and clone versioned Docker environments.
+Denv is a tool to build, deploy, launch and monitor versioned Docker environments.
 
 Denv operates on three different entity types :
 
