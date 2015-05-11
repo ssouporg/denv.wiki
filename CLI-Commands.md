@@ -6,7 +6,6 @@ Commands:
     env         show the details of an environment
     addenv      add a new environment
     rmenv       remove an environment
-    clone       clone an environement
 
     confs       list registered configurations
     addconf     register a new configuration
