@@ -1,3 +1,5 @@
+Even though the project is in early stages of development, the main functionalities are already taking shape, and I think it is a good time to share it with the community: comments, critics and code contributions are most welcome.
+
 # Artifact Deploy (For contributors)
 
 ## Snapshots
