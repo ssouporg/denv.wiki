@@ -2,8 +2,8 @@ Docker makes single container applications easily manageable: we can keep multip
 
 The same is not true for multicontainer applications.
 
-The following use cases have been taken into account so far:
-- a specific version of an application needs to be instantiated for bug retrospective analysis or for demo purpose. All the correct dependencies need to be instantiated and in the correct order, which may be tedious for complex applications. 
+The following use cases motivated me to create this tool:
+- a specific version of an application needs to be instantiated for bug retrospective analysis and/or for demo purpose. All the correct dependencies need to be instantiated and in the correct order, which may be tedious for complex applications. 
 - a new fresh environment needs to be instantiated by the application test suite every time the tests are run. The environment must be removed once the tests end.
 
 The goal with Denv is to provide an easy way to run and manage multiple instances and versions of the same single or multiprocess application, and to support the common use cases. 
