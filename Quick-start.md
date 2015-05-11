@@ -21,3 +21,6 @@ An environment must bind any free variable still unbound (not bound in the versi
 
 Denv keeps track of registered environments, environment configurations and versions. 
 Currently all this information is stored in a MongoDB repository.
+
+The goal with Denv is to provide an easy way to run and monitor multiple instances and versions of the same single or multiprocess application, and to support the common use cases. 
+For example, the implementation of pipelines may be considered in the future to support the continuous delivery use case.
