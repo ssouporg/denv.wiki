@@ -2,7 +2,7 @@ Denv is a tool to build, deploy, launch and clone versioned Docker environments.
 
 Denv operates on three different entity types :
 
-**- static environment configuration**
+- **static environment configuration**
 
 **- environment configuration version**
 
