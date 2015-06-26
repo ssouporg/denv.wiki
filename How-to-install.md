@@ -32,7 +32,22 @@ And run the server (replace the ip/port with the one of your Docker and MongoDB 
 
 # CLI Installation
 
-You can choose to install the Denv Command Line Interface (CLI) as a Docker image or as a Java application running directly on your host.
+You can choose to install the Denv Command Line Interface (CLI) as a Docker image or as a Java application running directly on your host and run it via [Nailgun](http://martiansoftware.com/nailgun/) or directly.
+
+## Via Nailgun (Fastest)
+
+Run the Nailgun server:
+
+    alias denv-ngd='sudo docker run -d --restart=always --name denv-ngd -e "DOCKERIZED_DENV_CLI=true" -e "DENV_SERVER_URL=http://172.17.42.1:8090" -v /:/dockerHost -v $(pwd):/dockerHostPwd -p 2113:2113 alebellu/denv /bin/bash /usr/bin/denv-ngd'
+
+Install Nailgun:
+
+    wget https://raw.githubusercontent.com/ssouporg/denv/master/ng -O /usr/bin/ng
+
+Run a command via Nailgun:
+
+    alias denv='/usr/bin/ng --nailgun-port 2113 org.ssoup.denv.cli.Main'
+    denv envs
 
 ## Dockerized
 
