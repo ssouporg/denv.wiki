@@ -38,7 +38,7 @@ You can choose to install the Denv Command Line Interface (CLI) as a Docker imag
 
 Run the Nailgun server:
 
-    alias denv-ngd='sudo docker run -d --restart=always --name denv-ngd -e "DOCKERIZED_DENV_CLI=true" -e "DENV_SERVER_URL=http://172.17.42.1:8090" -v /:/dockerHost -v $(pwd):/dockerHostPwd -p 2113:2113 alebellu/denv /bin/bash /usr/bin/denv-ngd'
+    sudo docker run -d --restart=always --name denv-ngd -e "DOCKERIZED_DENV_CLI=true" -e "DENV_SERVER_URL=http://172.17.42.1:8090" -v /:/dockerHost -v $(pwd):/dockerHostPwd -p 2113:2113 alebellu/denv /bin/bash /usr/bin/denv-ngd
 
 Install Nailgun:
 
