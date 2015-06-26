@@ -42,7 +42,8 @@ Run the Nailgun server:
 
 Install Nailgun:
 
-    wget https://raw.githubusercontent.com/ssouporg/denv/master/ng -O /usr/bin/ng
+    [unix] wget https://raw.githubusercontent.com/ssouporg/denv/master/ng -O /usr/bin/ng
+    [wind] wget https://raw.githubusercontent.com/ssouporg/denv/master/ng.exe -O ng.exe
 
 Run a command via Nailgun:
 
